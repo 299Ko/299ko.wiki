@@ -1,4 +1,4 @@
-# Intro
+## Intro
 
 **299Ko** is a French **CMS** (Content Management System), written in [PHP](https://en.wikipedia.org/wiki/PHP). Derived recently from the CMS [99ko](https://github.com/99kocms), it maintains the same philosophy. It is released as [free software](https://en.wikipedia.org/wiki/Free_software) under the [GNU GPL v3](https://en.wikipedia.org/wiki/GNU_General_Public_License). Completely free, it allows anyone to create their own website, blog, image gallery, etc., without any programming knowledge. Primarily designed for beginners but usable by everyone, 299Ko can be easily modified to suit individual needs. With a little practice, you'll soon be able to create your own graphic style (theme) or even your own modules (plugins) to further extend the capabilities of this lightweight CMS.
 
